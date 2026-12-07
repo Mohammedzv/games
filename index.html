@@ -2,12 +2,36 @@
 <section id="home" class="card"><p class="eyebrow">جلسة جديدة</p><h1>يلا نلعب؟</h1><p class="muted">واحد يسأل… والتاني يجاوب، وكل حاجة بتظهر لحظيًا على الجهازين.</p><button id="createRoom" class="primary">إنشاء غرفة</button><div class="joinbox"><input id="roomCodeInput" maxlength="8" placeholder="كود الغرفة (8 خانات)"><button id="joinRoom" class="secondary">دخول الغرفة</button></div><p id="homeStatus" class="status"></p></section>
 <section id="lobby" class="card hidden"><p class="eyebrow">الغرفة جاهزة</p><h1>ابعت الكود لهاله</h1><div class="room-code" id="roomCode">------</div><button id="copyCode" class="secondary full">نسخ كود الغرفة</button><p id="lobbyStatus" class="status">في انتظار دخول هاله.</p><button id="startGame" class="primary full hidden">ابدأوا اللعب</button></section>
 <section id="play" class="card hidden"><div class="playhead"><span id="roleLabel"></span><span id="roundLabel">جلسة أسئلة مفتوحة</span></div><div id="hostComposer"><label for="questionInput">اكتب السؤال لهاله</label><textarea id="questionInput" rows="3" placeholder="اكتب سؤالك هنا…"></textarea><button id="sendQuestion" class="primary full">إرسال السؤال</button><div id="answerPanel" class="answer-panel hidden"><small>إجابة هاله</small><p id="answerText"></p></div><button id="nextQuestion" class="secondary full hidden">السؤال التالي</button><button id="revealButton" class="reveal-link">إظهار المفاجأة يدويًا</button></div><div id="guestView" class="hidden"><div class="question-box"><small>السؤال</small><h2 id="incomingQuestion">مستنيين السؤال…</h2></div><label for="answerInput">إجابتك</label><textarea id="answerInput" rows="3" placeholder="اكتبي إجابتك هنا…"></textarea><button id="sendAnswer" class="primary full">إرسال الإجابة</button><p id="guestWait" class="status"></p></div><p id="playStatus" class="status"></p></section>
-<section id="love" class="card love-card hidden"><div class="glow">♥</div><p class="love-kicker">رسالة من القلب</p><h1>هاله… ❤️</h1><div class="love-message">يمكن بدأنا اللعبة بسؤال وجواب، لكن في كلام جوايا أكبر من أي لعبة…
+<section id="love" class="card love-card hidden">
+  <div class="love-topline"><span>♥ رسالة من القلب ♥</span></div>
+  <h1>إلى هالة… ❤️</h1>
+  <p class="love-intro">في كلام كتير جوايا، ودي محاولة صغيرة أوصف بيها مكانك في قلبي</p>
+  <figure class="halla-photo-wrap">
+    <div class="photo-halo"></div>
+    <img class="halla-photo" src="hala.jpg" alt="صورة هالة" />
+    <figcaption>أجمل صدفة وأحلى حكاية ❤️</figcaption>
+  </figure>
+  <div class="love-message">يا هالة.. أنا مش بحبك، أنا غرقان فيكي للآخر
+حبي ليكي مش مجرد كلمة.. ده إحساس في قلبي بيصادر
+كل حاجة حواليا بتفكرني بيكي وبتاخدني ليكي
+حتى سكوتي لما بيجي، بيكون كله كلام عنيكي
 
-أنا بحبك يا هاله. بحب وجودك في حياتي، وبحب تفاصيلك وضحكتك.
+أنا بغير عليكي من الهوا اللي بيلمس وشك
+وبشوف الدنيا كلها بتصغر لما بلمح ظلك
+لو تعبت في يوم وجيت على نفسي عشان أرضيكي
+مش هحس بأي تعب طول ما عيني شايفاكي وبتحبيكي
 
-مش هقولك إن كل الأيام هتكون سهلة، لكن أوعدك إني أحاول دايمًا أكون صادق معاكي، أسمعك، أحترمك، وأكون سند ليكي.
+إنتي مش بس حبيبتي.. إنتي قلبي اللي بيدق جوايا
+إنتي اللي لما بقع بتمديلي إيدك وتبقي دوايا
+حبي ليكي مالوش حدود ولا ليه مقياس أو وزن
+إنتي الفرحة اللي مستنياها بعد أي حزن
 
-نفسي نكبر سوا، ونحقق أحلامنا، ونبني ذكريات حلوة. أوعدك إني أفضل أختارك كل يوم، وأحافظ على الحب اللي بينا بالفعل قبل الكلام.
-
-إنتي إنسانة نفسي أكمل معاها الطريق. بحبك يا هاله، وبتمنى يكون لينا مستقبل أجمل من كل اللي بنحلم بيه. ❤️</div><button id="playMusic" class="music-button">▶ شغّلي أغنيتنا</button><p id="musicStatus" class="status">أضيفوا ملف music.mp3 بجانب ملفات الموقع لتشغيل الأغنية.</p><audio id="song" src="music.mp3" loop></audio></section><footer>جلسة خاصة • الأسئلة بتتزامن مباشرة</footer></main><script type="module" src="app.js"></script></body></html>
+لو الدنيا كلها وقفت ضدي، وجودك كفاية يطمني
+صوتك بس لو جه في بالي، كل همومي بتنساني
+هفضل أحبك أكتر وأكتر، كل يوم عن اللي قبله
+يا هالة.. إنتي الحب اللي عمري ما هبدله ولا هسيبه</div>
+  <div class="love-signature">بحبك يا هالة <span>♥</span></div>
+  <button id="playMusic" class="music-button">▶ شغّلي أغنيتنا</button>
+  <p id="musicStatus" class="status">أضيفوا ملف music.mp3 بجانب ملفات الموقع لتشغيل الأغنية.</p>
+  <audio id="song" src="music.mp3" loop></audio>
+</section><footer>جلسة خاصة • الأسئلة بتتزامن مباشرة</footer></main><script type="module" src="app.js"></script></body></html>
