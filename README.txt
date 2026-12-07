@@ -16,3 +16,7 @@
 
 
 مهم: لا يمكن تشغيل ملفات Firebase مباشرة من مدير الملفات (file://). انشرها على GitHub Pages أو استضافة HTTPS. لم يتم اختبار الاتصال الفعلي بقاعدة Firebase من داخل هذه الحزمة.
+
+
+IMPORTANT - Realtime Database Rules
+Open Firebase Console > Realtime Database > Rules, replace the rules with the contents of database.rules.json, then click Publish. The equality operators in this rules file use Firebase Rules syntax (==). Make sure Anonymous is enabled under Authentication > Sign-in method.
